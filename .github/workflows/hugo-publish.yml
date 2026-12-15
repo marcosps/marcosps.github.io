@@ -28,7 +28,7 @@ jobs:
     - name: Deploy
       uses: peaceiris/actions-gh-pages@v4
       with:
-        github_token: ${{ secrets.HUGO_GH_TOKEN }}
+        github_token: ${{ secrets.GITHUB_TOKEN }}
         cname: mpdesouza.com
         branch: gh-pages
         publish_branch: gh-pages
