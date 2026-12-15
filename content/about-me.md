@@ -22,6 +22,6 @@ I have contributed to interesting open source projects, like
 [bubblewrap](https://github.com/containers/bubblewrap/commits?author=marcosps),
 [supportutils](https://github.com/openSUSE/supportutils/commits?author=marcosps) and others.
 
-Feel free to reach me out on [Mastodon](https://floss.social/@mpdesouza),
+Feel free to reach me out on [Mastodon](https://mastodon.social/@mpdesouza),
 [LinkedIn](https://www.linkedin.com/in/marcospsouza/) or
 by email (me at mpdesouza.com).
