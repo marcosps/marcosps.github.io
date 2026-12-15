@@ -44,7 +44,7 @@ params:
 
   socialIcons:
     - name: mastodon
-      url: "https://floss.social/@mpdesouza"
+      url: "https://mastodon.social/@mpdesouza"
     - name: linkedin
       url: "https://www.linkedin.com/in/marcospsouza"
     - name: github
